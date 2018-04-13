@@ -31,3 +31,7 @@ TSLint on your machine:
 **WARNING:** There is bug in TSLint, it doesn't report some errors when you're using \r\n line break. So be sure your IDE is set to use LF separator:
 
 ![Separator](http://rpro.firest.cz/separator.png)
+
+## Run tests
+1. Frontend: Run `npm run test` (or `yarn test`)
+2. Backend: Run `php artisan dusk`
