@@ -1,5 +1,3 @@
-# Courses and books
-
 * JavaScript: https://www.udemy.com/javascript-bootcamp-2016/
 * JavaScript ES6 features: https://www.udemy.com/es6-bootcamp-next-generation-javascript/
 * TypeScript: https://www.udemy.com/understanding-typescript/learn/
