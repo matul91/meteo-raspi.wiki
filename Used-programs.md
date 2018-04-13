@@ -1,5 +1,3 @@
-# Used programs
-
 ## Frontend
 * WebStorm - https://www.jetbrains.com/webstorm/
 * For fast prototyping - VSCode - https://code.visualstudio.com/
