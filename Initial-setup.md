@@ -19,3 +19,15 @@
 10.  Run `php artisan key:generate`
 11.  Run `npm install` (or yarn)
 12.  Run `npm run dev` (or yarn dev)
+
+## Watch files (frontend devs)
+1. To work with TS and SASS files, run `yarn watch` command (it will watch your files and transpile them into JS and CSS)
+
+## Enable linter (frontend devs)
+TSLint on your machine:
+1. To run TSLint in WebStorm, go to File > Settings > Languages & Frameworks > TypeScript > TSLint > Check Enable (in VSCode you don't have to do anything, VSCode enables TSLint for you)
+2. To run TSLint via CMD, you have to install Node.js dependencies, then run command `./node_modules/.bin/tslint --project tsconfig.json` (with backward slash in Windows), more about running via CMD is here https://palantir.github.io/tslint/usage/cli/
+
+**WARNING:** There is bug in TSLint, it doesn't report some errors when you're using \r\n line break. So be sure your IDE is set to use LF separator:
+
+![Separator](http://rpro.firest.cz/separator.png)
