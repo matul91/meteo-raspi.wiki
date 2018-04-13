@@ -1,1 +1,2 @@
-Welcome to the meteo-raspi wiki!
+# Pages
+[Basic information about project](Basic-information)
