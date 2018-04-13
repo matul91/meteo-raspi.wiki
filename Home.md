@@ -1,7 +1,7 @@
 # Pages
-[Basic information about project](Basic-information)
+[Basic information about the project](Basic-information)
 
-[Initial setup to make project works](Initial-setup)
+[Initial setup to make the project works](Initial-setup)
 
 [Courses and books used to learn technologies used in this project](Courses-and-books)
 
