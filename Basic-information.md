@@ -1,6 +1,6 @@
 # Basic information
 
-Welcome to the meteo-raspi wiki!
+Welcome to the meteo-raspi wiki! This project is created as school project by @matul91, @Fir3st and @FestikCZ.
 
 ## Architecture
 
