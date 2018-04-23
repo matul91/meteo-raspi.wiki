@@ -1,4 +1,4 @@
-# Pages
+# Index
 [Basic information about the project](Basic-information)
 
 [Initial setup to make the project works](Initial-setup)
